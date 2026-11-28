@@ -1,3 +1,4 @@
+c37eb9f Pass ?w= into git-blob raster optimize so thumbs shrink.
 d4e4ae8 Add consolidated AGENTS.md and server-side mesh publish guidance.
 a80058f feat(relay): add .relay.yaml and get hook for markdown/WebP
 3022b16 Update teaser concepts and prompts
