@@ -44,7 +44,7 @@ Review the entire local render with captions, including the handoff into the bro
 
 ## Mobile and social files
 
-The Pages pipeline preserves the published v3 landscape master and makes the [portrait teaser](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile/teaser-portrait.mp4) and [Instagram clip](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile/instagram-reel.mp4) from that same edit. Both are 1080×1920 with English captions in the image. The [vertical cover](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile/cover.jpg) and [YouTube thumbnail](social/youtube-thumbnail.jpg) are also published.
+The Pages pipeline preserves the published v3 landscape master and makes the [portrait teaser](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile-v2/teaser-portrait.mp4) and [YouTube Shorts and Instagram Reels cut](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile-v2/vertical-short.mp4) from that same edit. Both are full-bleed 1080×1920 with English captions in the image. The portrait cut reframes original artwork with timed horizontal pans and portrait versions of the disclosure, dossier, and end title. The [vertical cover](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile-v2/cover.jpg) and [YouTube thumbnail](social/youtube-thumbnail.jpg) are also published.
 
 To render locally, install Pillow and a supported bold font (DejaVu Sans or macOS Arial), then run:
 

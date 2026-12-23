@@ -28,6 +28,14 @@ pages:
         sha256sum --check
     - (cd public/releases/stars-die/v2 && sha256sum teaser.mp4 > teaser.mp4.sha256)
     - (cd public/releases/stars-die/v3 && sha256sum teaser.mp4 > teaser.mp4.sha256)
-    - python3 scripts/render_portrait.py public/releases/stars-die/v3/teaser.mp4 public/releases/stars-die/v3/captions.en.vtt public/releases/stars-die/v3/mobile
-    - (cd public/releases/stars-die/v3/mobile && sha256sum teaser-portrait.mp4 instagram-reel.mp4 > SHA256SUMS)
-    - 'printf "%s\n" ''<!doctype html><html lang="en"><meta charset="utf-8"><title>Forgotten Future Teaser</title><h1>Forgotten Future Teaser</h1><p><a href="https://www.forgottenfuturebook.com/media/">Watch the teaser</a></p><p><a href="releases/stars-die/v3/teaser.mp4">Widescreen teaser</a> · <a href="releases/stars-die/v3/mobile/teaser-portrait.mp4">Portrait teaser</a> · <a href="releases/stars-die/v3/mobile/instagram-reel.mp4">Instagram Reel</a> · <a href="releases/stars-die/v3/transcript.html">Descriptive transcript</a></p><p><a href="releases/stars-die/v1/teaser.mp4">Original teaser</a> · <a href="releases/stars-die/v2/teaser.mp4">Previous revision</a></p>'' > public/index.html'
+    - |
+      for file in teaser-portrait.mp4 instagram-reel.mp4 cover.jpg SHA256SUMS; do
+        release="public/releases/stars-die/v3/mobile"
+        install -d "$release"
+        curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 90 \
+          --output "$release/$file" "https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile/$file"
+      done
+      (cd public/releases/stars-die/v3/mobile && sha256sum --check SHA256SUMS)
+    - python3 scripts/render_portrait.py public/releases/stars-die/v3/teaser.mp4 public/releases/stars-die/v3/captions.en.vtt public/releases/stars-die/v3/mobile-v2
+    - (cd public/releases/stars-die/v3/mobile-v2 && sha256sum teaser-portrait.mp4 vertical-short.mp4 cover.jpg > SHA256SUMS)
+    - 'printf "%s\n" ''<!doctype html><html lang="en"><meta charset="utf-8"><title>Forgotten Future Teaser</title><h1>Forgotten Future Teaser</h1><p><a href="https://www.forgottenfuturebook.com/media/">Watch the teaser</a></p><p><a href="releases/stars-die/v3/teaser.mp4">Widescreen teaser</a> · <a href="releases/stars-die/v3/mobile-v2/teaser-portrait.mp4">Full-screen portrait teaser</a> · <a href="releases/stars-die/v3/mobile-v2/vertical-short.mp4">YouTube Short and Instagram Reel</a> · <a href="releases/stars-die/v3/transcript.html">Descriptive transcript</a></p><p><a href="releases/stars-die/v1/teaser.mp4">Original teaser</a> · <a href="releases/stars-die/v2/teaser.mp4">Previous revision</a></p>'' > public/index.html'
