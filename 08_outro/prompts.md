@@ -18,7 +18,7 @@ Note: No generic witch attributes (hats, etc.). The "witch" look comes from the 
 
 ## Hero Image 5: Final Serene Sky
 **Prompt:** A serene view from the ground looking at the horizon and Earth's sky during the dawn. 
-The sky has cleared enough to reveal the Moon fragments scattered across the horizon and sky. Peaceful but scarred.
+The sky clears to reveal a low arc of hollow shell fragments within the atmosphere above scarred northern African shelves. Dawn is quiet.
 
 ## Hero Image 6: Lem's Technician Disguise (Cradle Zero)
 **Prompt:** Lem (the Wood Vessel) in a parched, tan technician's uniform, standing in a crowded, festive city plaza at **Cradle Zero**. The city is built with **Synodic mounds** of matte substrate integrated into white stone high-rises. Citizens are laughing in open-air cafes, unaware of the **Striders** (Wellsian tripods) cleaning windows above them. Lem's eyes look slightly out of focus—he looks like a ghost in a costume of static. (Visualizes the Core's festive, slave-driven paradise.)

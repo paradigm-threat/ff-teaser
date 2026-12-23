@@ -21,7 +21,7 @@
         - **The Mirror Greeting:** Inside the **Spire City** (Pillar of Fire), Lem and a non-aggressive Gorgon mirroring each other's gestures—palms open with glowing light nodes.
         - **The Propaganda:** A massive city-wide broadcast showing **Arlo's village** on high-resolution screens, designating it as a "terrorist cell."
     - **AI Lynn Interface:** A flickering, teal-colored data-stream over **Lem's** vision as he watches the Archivists' "mercy mission" from the shadows.
-- **Final Shot:** A serene view from Earth (Year 15 AT). The sky has cleared (The Archivists are "clearing the air"), revealing the Moon fragments scattered across the horizon in a galaxy-like trail.
+- **Final Shot:** A serene view from Earth (Year 15 AT). The sky has cleared (The Archivists are "clearing the air"), revealing the Moon fragments scattered across the horizon in a low arc within the same air. Remaining cliffs and shelves carry scars from the Great Fry.
 - **Ending:** Title text "**Forgotten Future**" and project information are displayed over this final serene shot, showing the contrast between the manufactured "paradise" cities on the horizon and the tattered *New Chronology* book in the foreground.
 
 The Great Beast shot depicts the heat-seeking wasteland individual at Cradle Zero. The White Forest bulls belong to a separate deferred visual pass. They are larger, four-footed, usually asleep in sunny clearings, and outside crew control.

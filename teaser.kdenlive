@@ -56,7 +56,7 @@
     </filter>
   </producer>
   <producer id="producer_3" in="0" out="167">
-    <property name="resource">00_intro/04_city_with_tripods/derive/hero_4_city_with_tripods.webp</property>
+    <property name="resource">00_intro/04_city_with_synodic_walkers/derive/hero_4_city_with_tripods.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_3">
@@ -107,7 +107,7 @@
     </filter>
   </producer>
   <producer id="producer_6" in="0" out="160">
-    <property name="resource">01_verse_1/02_glazing_ocean/derive/hero_2_glazing_ocean.webp</property>
+    <property name="resource">01_verse_1/02_glazing_ocean/hero_2_glazing_ocean.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_6">
@@ -158,7 +158,7 @@
     </filter>
   </producer>
   <producer id="producer_9" in="0" out="160">
-    <property name="resource">01_verse_1/05_moon_detail_variation/derive/hero_5_moon_detail_variation.webp</property>
+    <property name="resource">01_verse_1/05_moon_detail_variation/hero_5_moon_detail_variation.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_9">
@@ -192,7 +192,7 @@
     </filter>
   </producer>
   <producer id="producer_11" in="0" out="427">
-    <property name="resource">02_chorus_1/02_tripods_in_the_city/derive/hero_2_tripods_in_the_city.webp</property>
+    <property name="resource">02_chorus_1/02_synodic_walkers_in_city/derive/hero_2_tripods_in_the_city.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_11">
@@ -260,7 +260,7 @@
     </filter>
   </producer>
   <producer id="producer_15" in="0" out="198">
-    <property name="resource">03_verse_2/04_mechanical_cells/derive/hero_4_mechanical_cells.webp</property>
+    <property name="resource">03_verse_2/04_synodic_shards/derive/hero_4_mechanical_cells.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_15">
@@ -294,7 +294,7 @@
     </filter>
   </producer>
   <producer id="producer_17" in="0" out="231">
-    <property name="resource">04_chorus_2/02_blasted_desert/derive/hero_2_blasted_desert.webp</property>
+    <property name="resource">04_chorus_2/02_cradle_zero_scorch/hero_2_blasted_desert.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_17">
@@ -362,7 +362,7 @@
     </filter>
   </producer>
   <producer id="producer_21" in="0" out="195">
-    <property name="resource">06_verse_3/01_future_war_&amp;_pillar_of_fire/derive/hero_1_future_war_&amp;_pillar_of_fire.webp</property>
+    <property name="resource">06_verse_3/01_mission_one_extinguish/hero_1_future_war_&amp;_pillar_of_fire.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_21">
@@ -396,7 +396,7 @@
     </filter>
   </producer>
   <producer id="producer_23" in="0" out="195">
-    <property name="resource">06_verse_3/03_desert_base/derive/hero_3_desert_base.webp</property>
+    <property name="resource">06_verse_3/03_cradle_zero_scorch/hero_3_desert_base.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_23">
@@ -413,7 +413,7 @@
     </filter>
   </producer>
   <producer id="producer_24" in="0" out="195">
-    <property name="resource">06_verse_3/04_person_on_moon_fragment/derive/hero_4_person_on_moon_fragment.webp</property>
+    <property name="resource">06_verse_3/04_adolescent_lem_on_moon_fragment/derive/hero_4_person_on_moon_fragment.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_24">
@@ -430,7 +430,7 @@
     </filter>
   </producer>
   <producer id="producer_25" in="0" out="195">
-    <property name="resource">06_verse_3/05_space_ship_launch/derive/hero_5_space_ship_launch.webp</property>
+    <property name="resource">06_verse_3/05_archivist_ship_launch/derive/hero_5_space_ship_launch.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_25">
@@ -447,7 +447,7 @@
     </filter>
   </producer>
   <producer id="producer_26" in="0" out="195">
-    <property name="resource">06_verse_3/06_incubating_cube/derive/hero_6_incubating_cube.webp</property>
+    <property name="resource">06_verse_3/06_metal_vessel_incubation/hero_6_incubating_cube.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_26">
@@ -498,7 +498,7 @@
     </filter>
   </producer>
   <producer id="producer_29" in="0" out="124">
-    <property name="resource">08_outro/01_the_great_beast/derive/hero_1_the_great_beast.webp</property>
+    <property name="resource">08_outro/01_siege_of_the_fire_city/hero_1_the_great_beast.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_29">
@@ -515,7 +515,7 @@
     </filter>
   </producer>
   <producer id="producer_30" in="0" out="124">
-    <property name="resource">08_outro/02_witch_humanoids/hero_2_witch_humanoids.webp</property>
+    <property name="resource">08_outro/02_metal_vessels_vanguard/hero_2_witch_humanoids.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_30">
@@ -532,7 +532,7 @@
     </filter>
   </producer>
   <producer id="producer_31" in="0" out="124">
-    <property name="resource">08_outro/03_electromagnetic_vortex/derive/hero_3_electromagnetic_vortex.webp</property>
+    <property name="resource">08_outro/03_rahu_extinguishing_fire/hero_3_electromagnetic_vortex_2.png</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_31">
@@ -549,7 +549,7 @@
     </filter>
   </producer>
   <producer id="producer_32" in="0" out="124">
-    <property name="resource">08_outro/04_final_serene_sky/derive/hero_4_final_serene_sky.webp</property>
+    <property name="resource">08_outro/04_final_serene_sky/hero_4_final_serene_sky.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_32">

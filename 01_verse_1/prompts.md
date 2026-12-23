@@ -3,7 +3,7 @@
 **Style Guide:** Cinematic, dark sci-fi, realistic epic sci-fi, H.R. Giger meets H.G. Wells, grainy 70s film stock aesthetic, high detail, 8k.
 
 ## Hero Image 1: Moon Eruption
-**Prompt:** A serene daytime moon suddenly erupting with luminous plasma from its poles. The plasma flows out into the sky like gentle fire. The ground below is shaking, dust rising. Cinematic, high energy, realistic.
+**Prompt:** The intact round Moon brightens like a second sun from within Earth’s atmospheric fringe. Keep the original bright eruption stills as the pre-break phase. Where Earth is seen at continent scale, the damage is concentrated across northern Africa and reaches into adjacent continents.
 
 ## Hero Image 2: Glazing Ocean
 **Prompt:** A hyper-realistic, high-resolution photograph of a vast ocean under a massive, glowing moon. 
