@@ -13,8 +13,8 @@
     - **Indigenous Resistance:** Scrappy human survivors attempting to defend their scavenged home (the ruins of the old base) with primitive weapons, only to be effortlessly brushed aside by the Metal Vessels' superior Synodic technology.
     - **The Secret War:**
         - AI Lynn's spectral interface blooming in Lem's HUD.
-        - Electronic Snakes slithering through the glowing White Forest.
-        - The Analog Sanctuary: Oscilloscopes pulsing in the dark, survivors in interface helmets.
+        - An Electronic Serpent rests among the living roots of the Silver Bight. It was raised by the Voidsmen and knows their villages as safe places. It roams outside the grove for energy and answers to no keeper.
+        - The Analog Sanctuary: Voidsmen in open-faced analog helmets tend living Wood. Paired amber temple contacts and a fine filament to a root show the connection.
     - **Year 22 AT Developments (The Great Stalemate):**
         - **The Disguise:** Lem in a parched, tan technician's uniform in the **Cradle Zero** plaza. He is surrounded by "happy" citizens in open-air cafes, a festive, slave-driven paradise built on Gorgon labor.
         - **The Warning:** **Iris Novak** grabbing Lem's arm in the crowded city center, a look of desperate urgency on her face as she warns the "King of the Gorgons" to flee.
@@ -23,3 +23,5 @@
     - **AI Lynn Interface:** A flickering, teal-colored data-stream over **Lem's** vision as he watches the Archivists' "mercy mission" from the shadows.
 - **Final Shot:** A serene view from Earth (Year 15 AT). The sky has cleared (The Archivists are "clearing the air"), revealing the Moon fragments scattered across the horizon in a galaxy-like trail.
 - **Ending:** Title text "**Forgotten Future**" and project information are displayed over this final serene shot, showing the contrast between the manufactured "paradise" cities on the horizon and the tattered *New Chronology* book in the foreground.
+
+The Great Beast shot depicts the heat-seeking wasteland individual at Cradle Zero. The White Forest bulls belong to a separate deferred visual pass. They are larger, four-footed, usually asleep in sunny clearings, and outside crew control.

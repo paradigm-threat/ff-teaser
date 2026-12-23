@@ -6,7 +6,7 @@
 **Prompt:** A dark, smog-filled future battlefield. A tremendous, blinding pillar of fire (Cradle Zero) reaches from the ground to the black sky. In the middle distance, a stadium-sized **Monolith** (2 legs, 2 arms) remains dormant like a massive statue. In the foreground, dozens of faceless **Metal Vessels** stand in perfect, clinical rows. Cinematic, oppressive, monumental scale.
 
 ## Hero Image 2: Mechanical White Forest 
-**Prompt:** An artificial forest made of glowing white technological trees. Luminous circuits and metal branches, no organic life. Eerie, cold light.
+**Prompt:** Living pale-barked Cloud-Piercers along the Silver Bight at dawn. Wet exposed roots, faint light in the grain, and living understory. A low seed-grown wagon shows the scale. Its curved body, wheels and mineralized axle read as one continuous growth pattern, with space around the hubs so they can turn. Omit assembled planks, nails, brackets, and bolt-on hardware. Cold tidal fog and film grain.
 
 ## Hero Image 3: Desert Base
 **Prompt:** A high-tech metal base built into a desolate desert with sharp cliffs and deep valleys. Desolate, industrial, futuristic.
@@ -49,5 +49,8 @@
 ### Shot: Gorgon Sabotage
 **Prompt:** An Archivist operative in a dark suit standing near a dormant **Gorgon** individual. All Gorgons appear identical, with a massive metallic "head" and whipping arms. The operative is tampering with the Gorgon's interface, intentionally triggering its "animalistic" failure state. In the background, a **Strider** begins to glow with violent red energy. (Visualizes the Archivists' method for creating "alien" threats to justify their rule.)
 
-### Shot: Mechanical Forest Growth
-**Prompt:** A "Wood" element forest of glowing white and silver mechanical trees spreading across a desolate landscape. Their branches form intricate circuits and geometric patterns. (Visualizes the Wood element machines constructing their structures.)
+### Alternate shot: Outreach flash-forward
+
+**Prompt:** A wheeled Wood-Water wagon supplies a few civilians in a failing Core city. Living roots brace a single broken stair. Show grown wheels with mineralized axle surfaces, continuous grain, dust, dark concrete, and restrained sap light. The wheels turn in natural gaps around their hubs. Give the wagon the silhouette of a living form shaped from a seed. The rest of the city remains in ruins.
+
+If a later shot includes White Forest tripods or shelter walkers, show a body tipping over its planted feet as a continuous root limb bows and sweeps forward. The legs have no hinged knees, rotating sockets, or telescoping sections. Grown wheels can turn on their axles. The three-legged Synodic Striders in the ruin shot retain their separate mechanical silhouette.

@@ -379,7 +379,7 @@
     </filter>
   </producer>
   <producer id="producer_22" in="0" out="195">
-    <property name="resource">06_verse_3/02_mechanical_white_forest/derive/hero_2_mechanical_white_forest.webp</property>
+    <property name="resource">06_verse_3/02_mechanical_white_forest/hero_2_mechanical_white_forest.webp</property>
     <property name="ttl">1</property>
     <property name="aspect_ratio">1</property>
     <filter id="filter_affine_22">
