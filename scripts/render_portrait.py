@@ -7,7 +7,6 @@ from pathlib import Path
 import re
 import subprocess
 from tempfile import TemporaryDirectory
-from textwrap import wrap
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
@@ -96,9 +95,27 @@ def portrait_graphics(scratch, font_path):
     title.save(scratch / 'title.png')
 
 
+def fit_caption(message, font_path, width):
+    for size in range(45, 35, -1):
+        font = ImageFont.truetype(str(font_path), size)
+        lines = []
+        line = ''
+        for word in message.split():
+            candidate = f'{line} {word}' if line else word
+            if line and font.getlength(candidate) > width:
+                lines.append(line)
+                line = word
+            else:
+                line = candidate
+        if line:
+            lines.append(line)
+        if len(lines) <= 3 and all(font.getlength(line) <= width for line in lines):
+            return font, lines
+    raise ValueError(f'Caption is too long for the portrait frame: {message}')
+
+
 def caption_images(captions, scratch, font_path):
     size = (880, 184)
-    font = ImageFont.truetype(str(font_path), 45)
     blank = scratch / 'blank.png'
     Image.new('RGBA', size).save(blank)
     cues = []
@@ -112,13 +129,7 @@ def caption_images(captions, scratch, font_path):
         caption = scratch / f'caption-{index:03}.png'
         image = Image.new('RGBA', size)
         draw = ImageDraw.Draw(image)
-        columns = 36
-        wrapped = wrap(message, columns)
-        while max(font.getlength(line) for line in wrapped) > size[0] - 48:
-            columns -= 1
-            wrapped = wrap(message, columns)
-        if len(wrapped) > 3:
-            raise ValueError(f'Caption needs more than three lines: {timing}')
+        font, wrapped = fit_caption(message, font_path, size[0] - 48)
         draw.rounded_rectangle((4, 4, size[0] - 4, len(wrapped) * 51 + 24), radius=15, fill=(11, 9, 13, 215))
         for offset, line in enumerate(wrapped):
             draw.text((440, 13 + offset * 51), line, font=font, anchor='mt', fill='white')
