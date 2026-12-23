@@ -40,3 +40,14 @@ python3 scripts/publish_teaser_transcript.py /path/to/transcript.html --cut teas
 ```
 
 Review the entire local render with captions, including the handoff into the broadcast and the final Cradle Zero sequence. Verify the v3 video, transcript, and checksum on GitLab Pages before updating the website’s archive URL, playback path, and checksum.
+
+
+## Mobile and social files
+
+The Pages pipeline preserves the published v3 landscape master and makes the [portrait teaser](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile/teaser-portrait.mp4) and [Instagram clip](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile/instagram-reel.mp4) from that same edit. Both are 1080×1920 with English captions in the image. The [vertical cover](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile/cover.jpg) and [YouTube thumbnail](social/youtube-thumbnail.jpg) are also published.
+
+To render locally, install Pillow and a supported bold font (DejaVu Sans or macOS Arial), then run:
+
+```sh
+python3 scripts/render_portrait.py teaser.mp4 captions.en.vtt output/mobile
+```
