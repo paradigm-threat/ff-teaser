@@ -1,0 +1,287 @@
+[
+  {
+    "at": 0,
+    "image": "00_intro/01_the_moon/hero_1_the_moon.webp",
+    "motion": "static",
+    "scene": "The intact Moon hangs low in blue atmospheric haze.",
+    "chapter": "The Moon",
+    "framing": "native"
+  },
+  {
+    "at": 7.32,
+    "image": "release-v2/classified-record.png",
+    "motion": "static",
+    "scene": "A redacted Archivist document hints at a hidden lunar installation."
+  },
+  {
+    "at": 12.84,
+    "image": "release-v2/lunar-approach.png",
+    "motion": "static",
+    "scene": "The intact Moon sits at the edge of Earth’s blue atmosphere.",
+    "framing": "native"
+  },
+  {
+    "at": 25.8,
+    "image": "release-v2/quiet-city.png",
+    "motion": "static",
+    "scene": "An industrial Monolith stands motionless above a city at dusk.",
+    "framing": "native"
+  },
+  {
+    "at": 33.88,
+    "image": "release-v2/capacitor-charges.png",
+    "motion": "static",
+    "scene": "An intact Moon flares like a second sun.",
+    "chapter": "The Great Fry",
+    "framing": "native"
+  },
+  {
+    "at": 43.04,
+    "image": "release-v2/ocean-glazes.png",
+    "motion": "static",
+    "scene": "A glass-like glaze advances across the ocean.",
+    "framing": "native"
+  },
+  {
+    "at": 46.68,
+    "image": "release-v2/wire-melts.png",
+    "motion": "static",
+    "scene": "Heat makes the lines sag above the road.",
+    "framing": "native"
+  },
+  {
+    "at": 55.9,
+    "image": "release-v2/analog-interference.png",
+    "motion": "static",
+    "framing": "native",
+    "scene": "An analog signal twists and breaks up."
+  },
+  {
+    "at": 65.56,
+    "image": "release-v2/cradle-prime-fracture.png",
+    "motion": "static",
+    "scene": "A slab breaks free with Cradle Prime rooted to its underside.",
+    "chapter": "The Moon fractures",
+    "framing": "native"
+  },
+  {
+    "at": 72.7,
+    "image": "04_chorus_2/02_falling_moon_chunks/hero_2_falling_moon_chunks.webp",
+    "motion": "static",
+    "scene": "Curved lunar shelves move through blue air above Earth.",
+    "framing": "native"
+  },
+  {
+    "at": 80.28,
+    "image": "04_chorus_2/01_shattered_moon_in_space/derive/hero_1_shattered_moon_in_space.webp",
+    "motion": "static",
+    "scene": "From the falling slabs, the altered shores of northern Africa come into view.",
+    "framing": "native"
+  },
+  {
+    "at": 87.98,
+    "image": "release-v2/urban-strider.png",
+    "motion": "static",
+    "scene": "A narrow three-legged Strider moves among ruined towers.",
+    "framing": "native"
+  },
+  {
+    "at": 100.14,
+    "image": "release-v2/tree-splits.png",
+    "motion": "static",
+    "scene": "A foreground tree splinters with the forest burning behind it.",
+    "chapter": "A world in collapse",
+    "framing": "native"
+  },
+  {
+    "at": 104.78,
+    "image": "release-v2/ridgeline-discharge.png",
+    "motion": "static",
+    "scene": "Electricity strikes an exposed mountain ridge.",
+    "framing": "native"
+  },
+  {
+    "at": 111.1,
+    "image": "release-v2/bridge-collapses.png",
+    "motion": "static",
+    "scene": "A steel bridge midspan drops into the river.",
+    "framing": "native"
+  },
+  {
+    "at": 117.3,
+    "image": "release-v2/window-warps.png",
+    "motion": "static",
+    "scene": "Heat softens the glass until it folds out of its iron window frame.",
+    "framing": "native"
+  },
+  {
+    "at": 122.12,
+    "image": "release-v2/shards-assemble.png",
+    "motion": "static",
+    "scene": "Tiny Synodic shards replicate and assemble on a fractured wall.",
+    "framing": "native"
+  },
+  {
+    "at": 131.82,
+    "image": "release-v2/drying-basin.png",
+    "motion": "static",
+    "scene": "A drying basin exposes stone shelves and stranded pier pilings.",
+    "chapter": "The Fire Cities",
+    "framing": "native"
+  },
+  {
+    "at": 146.58,
+    "image": "release-v2/salt-glare.png",
+    "motion": "static",
+    "scene": "Sunlight off the exposed salt blinds the horizon beside a line of stopped trucks.",
+    "framing": "native"
+  },
+  {
+    "at": 152.68,
+    "image": "release-v2/first-fire-city.png",
+    "motion": "static",
+    "scene": "An early Fire City and its heat plume rise above the dry basin.",
+    "framing": "native"
+  },
+  {
+    "at": 160.0,
+    "image": "release-v2/dying-television.png",
+    "motion": "static",
+    "scene": "A battered television breaks up during the original lunar broadcast.",
+    "framing": "native",
+    "chapter": "The broadcast"
+  },
+  {
+    "at": 169.02,
+    "image": "05_interlude_nixon/03_broadcast_listeners/broadcast-listeners.webp",
+    "motion": "static",
+    "scene": "Three civilians listen to a battered radio in a coastal shelter.",
+    "framing": "native"
+  },
+  {
+    "at": 176.32,
+    "image": "release-v2/radio-closeup.png",
+    "motion": "static",
+    "scene": "A listener steadies the radio as the signal drops.",
+    "framing": "native"
+  },
+  {
+    "at": 184.62,
+    "image": "05_interlude_nixon/04_lunar_salvage/lunar-salvage.webp",
+    "motion": "static",
+    "scene": "Core crews fit lift engines into two curved pieces of lunar rock.",
+    "framing": "native"
+  },
+  {
+    "at": 192.86,
+    "motion": "static",
+    "scene": "A television phosphor collapses to a thin trace as the broadcast fades.",
+    "video": "release-v2/crt-trace.mp4"
+  },
+  {
+    "at": 203.27,
+    "image": "release-v2/pillar-after-time.png",
+    "motion": "static",
+    "scene": "The Pillar of Fire fills the sky as the drums return.",
+    "chapter": "The After Time",
+    "framing": "native"
+  },
+  {
+    "at": 209.02,
+    "image": "release-v2/white-forest-water-wagon.png",
+    "motion": "static",
+    "scene": "A villager guides a four-wheeled water wagon grown from seed.",
+    "framing": "native"
+  },
+  {
+    "at": 214.9,
+    "image": "release-v2/cradle-zero.png",
+    "motion": "static",
+    "scene": "The Cable Trail leads through red sand to the ground-level Gorgon hive.",
+    "framing": "native"
+  },
+  {
+    "at": 222.82,
+    "image": "release-v2/lunar-crew.png",
+    "motion": "static",
+    "scene": "Three workers on a lunar slab look out over Earth.",
+    "framing": "native"
+  },
+  {
+    "at": 226.9,
+    "image": "release-v2/metal-vessel.png",
+    "motion": "static",
+    "scene": "A Core chamber fabricates a metal vessel.",
+    "framing": "native"
+  },
+  {
+    "at": 229.65,
+    "image": "06_verse_3/05_archivist_ship_launch/derive/hero_5_space_ship_launch.webp",
+    "motion": "static",
+    "scene": "An Archivist craft rises through the low lunar debris.",
+    "framing": "native"
+  },
+  {
+    "at": 232.0,
+    "image": "release-v2/scarce-forage.png",
+    "motion": "static",
+    "scene": "Several villagers search a depleted terrace farm for edible plants.",
+    "framing": "native"
+  },
+  {
+    "at": 243.52,
+    "image": "release-v2/hyper-sleep-ward.png",
+    "motion": "static",
+    "scene": "Maintenance crews pass through a ward of closing hyper-sleep capsules.",
+    "framing": "native"
+  },
+  {
+    "at": 250.42,
+    "video": "release-v2/synodic-smog.mp4",
+    "motion": "static",
+    "scene": "Advancing Synodic smog covers the stars over a dark sea.",
+    "chapter": "The stars go dark"
+  },
+  {
+    "at": 259.08,
+    "video": "release-v2/coastal-lightning.mp4",
+    "motion": "static",
+    "scene": "Lightning crosses the sky and reflects in the flooded coast."
+  },
+  {
+    "at": 273.8,
+    "image": "release-v2/flooded-road.png",
+    "motion": "static",
+    "scene": "A row of utility poles and the stone parapet of a road stand half submerged as the storm clears.",
+    "framing": "native"
+  },
+  {
+    "at": 281.04,
+    "image": "release-v2/great-beast.png",
+    "motion": "static",
+    "scene": "The Great Beast moves on two legs and two supporting arms near Cradle Zero.",
+    "chapter": "Cradle Zero",
+    "framing": "native"
+  },
+  {
+    "at": 291.88,
+    "image": "release-v2/cradle-watch.png",
+    "motion": "static",
+    "scene": "A crew on the Cradle Zero perimeter lights the route and lays a cable toward the gate.",
+    "framing": "native"
+  },
+  {
+    "at": 295.0,
+    "image": "08_outro/04_final_serene_sky/hero_4_final_serene_sky.webp",
+    "motion": "static",
+    "scene": "A quiet landscape lies beneath the broken lunar arc.",
+    "framing": "native"
+  },
+  {
+    "at": 297.75,
+    "image": "release-v2/title-card.png",
+    "motion": "static",
+    "scene": "The five-element emblem appears above the title Forgotten Future.",
+    "chapter": "Forgotten Future"
+  }
+]

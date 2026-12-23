@@ -18,4 +18,9 @@ pages:
     - python3 render_teaser.py --audio /tmp/stars-die.mp3 --output public/releases/stars-die/v1/teaser.mp4 --jobs 2
     - cp stars-die.en.vtt public/releases/stars-die/v1/captions.en.vtt
     - python3 scripts/publish_teaser_transcript.py public/releases/stars-die/v1/transcript.html
-    - 'printf "%s\n" ''<!doctype html><html lang="en"><meta charset="utf-8"><title>Forgotten Future Teaser</title><h1>Forgotten Future Teaser</h1><p><a href="https://www.forgottenfuturebook.com/media/">Watch the teaser</a></p><p><a href="releases/stars-die/v1/transcript.html">Descriptive transcript</a></p>'' > public/index.html'
+    - install -d public/releases/stars-die/v2
+    - python3 render_teaser.py --audio /tmp/stars-die.mp3 --cut teaser-cut-v2.json --release-check --output public/releases/stars-die/v2/teaser.mp4 --jobs 2
+    - cp stars-die.en.vtt public/releases/stars-die/v2/captions.en.vtt
+    - python3 scripts/publish_teaser_transcript.py public/releases/stars-die/v2/transcript.html --cut teaser-cut-v2.json
+    - (cd public/releases/stars-die/v2 && sha256sum teaser.mp4 > teaser.mp4.sha256)
+    - 'printf "%s\n" ''<!doctype html><html lang="en"><meta charset="utf-8"><title>Forgotten Future Teaser</title><h1>Forgotten Future Teaser</h1><p><a href="https://www.forgottenfuturebook.com/media/">Watch the teaser</a></p><p><a href="releases/stars-die/v2/teaser.mp4">Revised teaser</a> · <a href="releases/stars-die/v2/transcript.html">Descriptive transcript</a></p><p><a href="releases/stars-die/v1/teaser.mp4">Original teaser</a></p>'' > public/index.html'
