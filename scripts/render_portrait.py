@@ -1,4 +1,4 @@
-"""Reframe the v3 teaser for full-screen phones and vertical social playback."""
+"""Reframe the teaser for full-screen phones and vertical social playback."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 ROOT = Path(__file__).resolve().parents[1]
 FPS = 30
 SIZE = (1080, 1920)
-CUT = ROOT / 'teaser-cut-v3.json'
+CUT = ROOT / 'teaser-cut-v4.json'
 FONT_PATHS = [
     Path('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'),
     Path('/System/Library/Fonts/Supplemental/Arial Bold.ttf'),
@@ -24,6 +24,7 @@ PORTRAIT_CENTERS = {
     12.84: .76, 25.8: .40, 46.68: .42, 104.78: .57, 169.02: .52,
     176.32: .56, 184.62: .38, 209.02: .42, 229.65: .61, 232.0: .42,
 }
+PORTRAIT_TRAVEL = {25.8: (.19, .59), 204.0: (.13, .85)}
 VIDEO_OPTIONS = (
     '-c:v', 'libx264', '-threads', '2', '-preset', 'veryfast', '-crf', '20',
     '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709',
@@ -170,7 +171,8 @@ def frame_shot(entry, index, start, end, scratch, blank, cues, last):
         center = PORTRAIT_CENTERS.get(at, .5)
         swing = (-1 if index % 2 else 1) * min(.13, .055 + frames / FPS * .005)
         phase = f'(1-cos(PI*n/{max(1,frames-1)}))/2'
-        x = f'(iw-ow)*({center-swing:.5f}+{2*swing:.5f}*{phase})'
+        a, b = PORTRAIT_TRAVEL.get(at, (center-swing, center+swing))
+        x = f'(iw-ow)*({a:.5f}+{b-a:.5f}*{phase})'
         filters.append(f"crop=w='trunc(ih*9/32)*2':h='trunc(ih/2)*2':x='{x}':y=0")
         filters.append('scale=1080:1920:flags=lanczos:out_color_matrix=bt709')
     filters += ['setsar=1', 'format=yuv420p']
@@ -210,12 +212,12 @@ def render_short(full, title, output):
            *VIDEO_OPTIONS, '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', output)
 
 
-def render(master, captions, output, jobs):
+def render(master, captions, output, jobs, cut=CUT):
     output.mkdir(parents=True, exist_ok=True)
     font_path = next(path for path in FONT_PATHS if path.is_file())
     master_probe = probe(master)
     frames = int(next(stream for stream in master_probe['streams'] if stream['codec_type'] == 'video')['nb_frames'])
-    entries = json.loads(CUT.read_text(encoding='utf-8'))
+    entries = json.loads(cut.read_text(encoding='utf-8'))
     starts = [round(entry['at'] * FPS) for entry in entries]
     with TemporaryDirectory(prefix='portrait-teaser-') as directory:
         scratch = Path(directory)
@@ -251,5 +253,6 @@ if __name__ == '__main__':
     parser.add_argument('captions', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--jobs', type=int, default=2, choices=range(1, 9))
+    parser.add_argument('--cut', type=Path, default=CUT)
     args = parser.parse_args()
-    render(args.master, args.captions, args.output, args.jobs)
+    render(args.master, args.captions, args.output, args.jobs, args.cut)
