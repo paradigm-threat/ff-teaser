@@ -1,10 +1,10 @@
 # Stars Die · Forgotten Future teaser
 
-The full 5:01 cut pairs Porcupine Tree’s **Stars Die** with 49 illustrated shots. The camera movement comes from slow pans and zooms on still artwork. The first half follows the Great Fry and the breaking Moon. The broadcast gives way to salvage, reconstruction, and Cradle Zero.
+The revised 5:01 cut pairs Porcupine Tree’s **Stars Die** with 40 distinct shots. The Great Fry and the breaking Moon give way to the broadcast, salvage, reconstruction, and Cradle Zero. The new illustrations keep their native detail with a dark matte where needed. The failing CRT, advancing smog, and coastal lightning use original animation.
 
 - [Watch on Forgotten Future](https://www.forgottenfuturebook.com/media/)
-- [MP4](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v1/teaser.mp4) · [Descriptive transcript](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v1/transcript.html)
-- [Shot list and camera moves](teaser-cut.json)
+- [Revised MP4](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v2/teaser.mp4) · [Descriptive transcript](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v2/transcript.html) · [Original cut](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v1/teaser.mp4)
+- [Revised shot list](teaser-cut-v2.json)
 - [English captions](stars-die.en.vtt)
 
 ## Render a local copy
@@ -12,17 +12,31 @@ The full 5:01 cut pairs Porcupine Tree’s **Stars Die** with 49 illustrated sho
 Use Python 3.9 or later and FFmpeg with `ffprobe`, H.264 (`libx264`), and AAC.
 
 ```sh
-python3 render_teaser.py --audio /path/to/stars-die.mp3 --output stars-die-teaser.mp4
+python3 render_teaser.py --audio /path/to/stars-die.mp3 --cut teaser-cut-v2.json --release-check --output stars-die-teaser.mp4
 ```
 
 The cut expects the 301.256-second master used on the site. Local audio and video are ignored by Git. The renderer produces a 1920×1080, 30 fps MP4 with web streaming metadata and chapters, and checks frame count and soundtrack length before replacing the output. `--height 360` makes a smaller review copy.
 
 ## Edit the cut
 
-Each shot in [teaser-cut.json](teaser-cut.json) records an absolute start time, artwork path, camera motion, and description. The last shot ends with the recording. Major section cuts follow the musical transitions. Many interior cuts follow peaks in the 55–155 Hz band around the editorial cue. The broadcast keeps longer holds and uses the [radio listeners](05_interlude_nixon/03_broadcast_listeners/broadcast-listeners.prompt.md) and [lunar salvage](05_interlude_nixon/04_lunar_salvage/lunar-salvage.prompt.md) stills.
+Each shot in [teaser-cut-v2.json](teaser-cut-v2.json) records an absolute start time, source path, framing, and description. The last shot ends with the recording. Major section cuts follow the musical transitions. Many interior cuts follow peaks in the 55–155 Hz band around the editorial cue. The broadcast alternates between the failing TV, radio listeners, and a lunar salvage crew.
 
 Edit the shot list and rerender to change the trailer. The numbered directories retain the concept artwork and development notes, including alternates. Use the [story canon](https://gitlab.com/clevertree/ff-story) when revising scenes. Review the cut and captions around any changed timing.
 
 ## Publish
 
-Open a GitLab merge request to `main`. After merging, GitLab Pages renders from the committed stills and the pinned, checksum-verified soundtrack. The public video, captions, and descriptive transcript share the `/releases/stars-die/v1/` path. For future cuts, update the path in the project pipeline and the website together so the browser can cache each release independently. Verify playback and seeking after the Pages job succeeds, then merge the website change.
+Open a GitLab merge request to `main`. After merging, GitLab Pages renders from the committed stills and the pinned, checksum-verified soundtrack. The revised video, captions, and descriptive transcript share the `/releases/stars-die/v2/` path. For future cuts, update the path in the project pipeline and the website together so the browser can cache each release independently. Verify playback and seeking after the Pages job succeeds, then merge the website change.
+
+## Prepare the revised cut
+
+[The v2 timeline](teaser-cut-v2.json) lists the intended subjects and shot timings. Prepare each pending source under `release-v2/`. The original concept files remain in their existing folders. For a 1080p release, make full-frame moving stills at 2560×1440 or better and inspect the center of interest at 100% in a rendered frame. Where a sharp widescreen still has fewer pixels, use the approved dark matte and preserve its native size. The matte supports sharp widescreen stills at 1600 pixels wide or more, with at least 1.42 megapixels of native detail. The television uses this framing too. Moving sources are silent and must cover their full slot at 30 frames per second. The original soundtrack supplies the audio.
+
+Run the source check against the pinned soundtrack before starting a full render. The check reports missing artwork, repeated paths, insufficient source resolution for the camera crop, and short motion sources.
+
+```sh
+python3 render_teaser.py --audio /path/to/stars-die.mp3 --cut teaser-cut-v2.json --check-only
+python3 render_teaser.py --audio /path/to/stars-die.mp3 --cut teaser-cut-v2.json --release-check --output stars-die-v2.mp4
+python3 scripts/publish_teaser_transcript.py /path/to/transcript.html --cut teaser-cut-v2.json
+```
+
+Review the entire local render with captions, including the handoff into the broadcast and the final Cradle Zero sequence. Verify the v2 video, transcript, and checksum on GitLab Pages before updating the website’s archive URL, playback path, and checksum.

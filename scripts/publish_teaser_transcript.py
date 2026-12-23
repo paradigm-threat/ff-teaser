@@ -1,13 +1,17 @@
 """Build the static text alternative from the shot list and caption cues."""
 
+import argparse
 from html import escape
 import json
 from pathlib import Path
 import re
-import sys
 
 root = Path(__file__).resolve().parents[1]
-shots = json.loads((root / 'teaser-cut.json').read_text(encoding='utf-8'))
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('output', type=Path)
+parser.add_argument('--cut', type=Path, default=root / 'teaser-cut.json')
+args = parser.parse_args()
+shots = json.loads(args.cut.read_text(encoding='utf-8'))
 captions = (root / 'stars-die.en.vtt').read_text(encoding='utf-8')
 entries = [(shot['at'], 'Picture', shot['scene']) for shot in shots]
 speaker = ''
@@ -27,7 +31,7 @@ for start, source, text in sorted(entries):
     items.append(f'<li><time datetime="PT{start:g}S">{minutes}:{seconds:02}</time> '
                  f'<strong>{escape(source)}</strong> {escape(text)}</li>')
 
-Path(sys.argv[1]).write_text(
+args.output.write_text(
     """<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stars Die Teaser · Descriptive transcript</title>

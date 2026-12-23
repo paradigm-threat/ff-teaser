@@ -1,5 +1,8 @@
 *.mp3
 *.mp4
+!release-v2/synodic-smog.mp4
+!release-v2/crt-trace.mp4
+!release-v2/coastal-lightning.mp4
 *.log
 .venv
 .env
