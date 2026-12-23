@@ -1,4 +1,4 @@
-"""Build the teaser's original dossier card and the end-of-broadcast animation."""
+"""Build the teaser’s editorial cards and end-of-broadcast animation."""
 
 from math import exp, sin
 from pathlib import Path
@@ -9,8 +9,22 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 MENLO = '/System/Library/Fonts/Menlo.ttc'
+BASKERVILLE = '/System/Library/Fonts/Supplemental/Baskerville.ttc'
 SIZE = 1920, 1080
 FPS = 30
+
+
+def concept_disclosure():
+    slate = Image.new('RGB', SIZE, '#090b12')
+    draw = ImageDraw.Draw(slate)
+    headline = ImageFont.truetype(BASKERVILLE, 96)
+    disclosure = ImageFont.truetype(MENLO, 42)
+    center = SIZE[0] // 2
+    draw.text((center, 475), 'Concept teaser only',
+              anchor='mm', fill='#f4eee2', font=headline)
+    draw.text((center, 608), 'All visuals are AI-generated.',
+              anchor='mm', fill='#d8dce4', font=disclosure)
+    slate.save(ROOT / 'concept-disclosure.png')
 
 
 def dossier():
@@ -70,5 +84,6 @@ def signal():
 
 
 if __name__ == '__main__':
+    concept_disclosure()
     dossier()
     signal()

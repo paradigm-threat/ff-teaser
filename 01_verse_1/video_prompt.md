@@ -4,7 +4,7 @@
 
 **The Sequence (Timing Guide):**
 1. **00:00-00:08 (The Moon Shook):** A macro close-up of the Moon’s surface. Suddenly, the cratered ground shudders, and ancient, buried mechanical structures—looking like a cross between a clockwork engine and a ribcage—partially emerge. Cyan-blue "Aether" plasma leaks from the fissures like liquid fire, defying gravity and curling upward into the blackness of space.
-2. **00:08-00:15 (The Ocean Glazed):** Transition to a wide shot of a terrestrial coastline. A massive monolithic shadow (a stadium-sized industrial frame) stands in the shallow water. Where its spindly, metallic legs touch the ocean, the water instantly freezes into a crystalline, steaming glaze of molten glass. The air ripples with intense heat distortion.
+2. **00:08-00:15 (The Ocean Glazed):** Transition to a wide shot of a terrestrial coastline. Closely spaced magnetic sound ripples sweep across the liquid water and draw its crests taut. Fire in the sky throws copper reflections across the moving ridges.
 3. **00:15-00:22 (Voices Buzzed):** A suburban neighborhood at dusk. TV screens in dark windows flicker with distorted "Alien" signal leaks. In the street, children stand perfectly still, staring at the sky. Their eyes reflect a faint, spiraling green pattern—the "Wood" element infection (Lem’s signature). Faint mechanical vines begin to grow over the power lines, causing them to sag and glow with heat.
 4. **00:22-00:30 (Stars Dived):** Looking up from the street. The sky begins to fracture. Massive silent pulses of white-hot plasma drop from the Moon like falling stars, trailing long streaks of fire. They aren't shooting stars—they are targeting pulses. The scene ends as the entire sky flashes a blinding, "grid-collapsing" white.
 
