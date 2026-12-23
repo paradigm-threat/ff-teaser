@@ -1,19 +1,5 @@
-# Agent instructions
+# Forgotten Future teaser
 
-Animated teaser for **Stars Die** / **Forgotten Future** visual concepts.
+Use a working branch and open a GitLab merge request to `main`. The default-branch Pages pipeline renders the trailer and publishes the video, captions, and transcript. The [README](README.md) describes the release and local render commands.
 
----
-
-## Git and go-live
-
-Catalog repo **`ff-teaser`** · branch **`main`** · publish origin **`pub1`**.
-
-| Step | Action |
-|------|--------|
-| 1 | Checkout **`main`**. |
-| 2 | **`git push pub1 HEAD:main`** first. |
-| 3 | **`git push gitlab HEAD:main`**. |
-
-**Narrative canon:** [`../ff-story/AGENTS.md`](../ff-story/AGENTS.md) and [`../ff-story/docs/AGENT_CONSISTENCY_CHECKLIST.md`](../ff-story/docs/AGENT_CONSISTENCY_CHECKLIST.md).
-
-*Last updated: 2026-08-23*
+The [shot list](teaser-cut.json) controls the release edit. Consult the [story canon](https://gitlab.com/clevertree/ff-story) when revising artwork or scene descriptions.
