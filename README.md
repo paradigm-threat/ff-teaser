@@ -9,7 +9,7 @@ This project is an animated teaser for the song **Stars Die** by Porcupine Tree,
 **Forgotten Future** is an AI-driven science fiction novel set in a post-apocalyptic Earth, ~15 years after the "Cataclysm"—the shattering of the Moon and the arrival of colossal mechanical entities. The narrative follows **Lem**, a humanoid Wood Vessel whose body and memory were reset to infancy at **Cradle Zero** before being raised in suburban anonymity.
 
 The teaser's imagery and tone directly parallel the events depicted in the story:
-- **The Moon's destruction** (opening verses) mirrors the Lunar Capacitor discharge and the resulting **Great Fry**.
+- **The Moon’s fracture** (opening verses) follows the Great Fry. The Hollow Moon’s failure interrupts Maya’s reset before Earth can rupture.
 - **The Monoliths' arrival** (verse 1) depicts the First Wave of massive, lumbering entities during the **Decade of Revelation**. These stadium-sized industrial machines feature **two massive legs and two primary arms**—forming a four-pointed stance often mistaken for a tripod by the public. They are grown organic-mechanical hybrids, distinct from the smaller, Wellsian **Striders** built by the **Gorgons** in the After Time.
 - **Humanity's dependency** (verses 2-3) reflects the aftermath where the **Archivists** (rebranded Technocratic Core) offer a utopian paradise of "no want and no pain" to erase indigenous culture and establish total control.
 
@@ -23,10 +23,10 @@ The teaser's imagery and tone directly parallel the events depicted in the story
     - **Monoliths:** Stadium-sized, grown organic-mechanical industrial plants with two legs, two arms, and a forward-arching head. Mistakenly called "Tripods" due to their movement patterns.
     - **Striders:** Smaller, high-speed vehicles piloted by **Gorgons**. Closely resemble Wellsian "Tripods" (articulated hoods, thin legs, tentacles). These fire **invisible heat rays** and were engineered by the Core as "perfect slave" builders.
 - **The Vessels:** 
-    - **Lem:** Adolescent protagonist carrying **AI Lynn** as a spectral data-stream in his Aether-Drive.
+    - **Lem:** The Wood Vessel was grown for healing and construction. Khali, the SI created by Lynn, persists in his Aether-Drive.
     - **Rahu & Ajax:** Reset loyalist commanders in clinical, Synodic-grown armor.
-    - **Metal Vessels:** Numerous, shared-consciousness units lacking individual spirits.
-    - **Gorgons (Builders):** Fire-aligned metallic entities with shared hiveminds. Evolved as a static Core experiment on the Moon; they migrate to Fire Cities like **Cradle Zero** for warmth.
+    - **Metal Vessels:** Vector can share one soul across a small squad of rebuilt bodies. The Core has been unable to scale his attention to a standing army.
+    - **Gorgons (Builders):** Fire-aligned metallic entities first built on the Moon. Their bodies follow marked build versions. They migrate to Fire Cities like **Cradle Zero** for warmth.
 
 ## Song Structure & Refined Timings
 

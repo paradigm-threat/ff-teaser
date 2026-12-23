@@ -6,7 +6,7 @@
 
 ## Visual Ideas
 - **Text Overlay:** "A conceptual teaser for Forgotten Future" (an unstarted game project).
-- **Opening Shot:** The moon, large and detailed in the night sky.
+- **Opening Shot:** The small low Moon in Earth’s atmospheric haze, its near-side ring aimed at Earth’s core.
 - **Sequence:** Slow fades between shots of the moon from Earth in various settings:
     - Reflecting in calm water.
     - Hanging over a vast, silent desert.

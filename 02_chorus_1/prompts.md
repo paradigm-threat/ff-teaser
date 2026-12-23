@@ -3,9 +3,7 @@
 **Style Guide:** Cinematic, dark sci-fi, realistic epic sci-fi, H.R. Giger meets H.G. Wells, grainy 70s film stock aesthetic, high detail, 8k.
 
 ## Hero Image 1: Disintegrating Moon
-**Prompt:** A wide shot from space showing the Earth's Moon in close proximity to Earth. 
-The Moon is a blinding white ball of rock and glowing plasma, like a sun. 
-Earth is visible in the background, partially scorched. Avoid any unnatural looking shapes or effects
+**Prompt:** The small Hollow Moon cracks within Earth’s upper atmosphere during the Great Fry. A split in the shell opens a view of scorched northern Africa below as the slab carrying the buried, root-grown Cradle Prime pyramid tears free of the main shell. A severed arc of the accelerator remains in the shell, the near-side section still oriented toward Earth’s core. [Fracture story reference](../../ff-story/media/settings/after-time/moon/hollow-moon-fracture.png).
 
 ## Hero Image 2: Monoliths in the City
 **Prompt:** Stadium-sized organic-mechanical **Monoliths** active in a human city. They have **two massive legs and two primary arms** that reach the ground for support and destruction. Their enormous heads arch forward, staring down at the skyscrapers. They use their mechanical arms like crane-assemblies to systematically dismantle power grids and buildings. They are indifferent to the exploding moon in the sky above. Grown industrial-biological entities, menacing, monumental scale. (Elder Synodics, distinct from later Wellsian Striders.)

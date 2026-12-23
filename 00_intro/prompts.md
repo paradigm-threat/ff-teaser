@@ -2,19 +2,25 @@
 
 **Style Guide:** Cinematic, dark sci-fi, realistic epic sci-fi, H.R. Giger meets H.G. Wells, grainy 70s film stock aesthetic, high detail, 8k, anamorphic lens flare.
 
+## Lunar visual continuity
+
+The small, fully spherical Moon lies at Earth’s atmospheric fringe, beneath and within the inner reaches of its Van Allen belts. Show a continuous haze across both bodies when both are visible. Its real orbit and breathable ecosystem were kept military secrets for centuries. The axis of the near-side ring always points through Earth’s center. In side views hide or foreshorten the near-side ring on the Earthward limb. The far-side ring is separate and visible from above. Its exterior is plain cratered shell around that ring until the rupture. Cradle Prime is inside the hollow crust.
+
+The intact Moon becomes bright enough to look like a second sun during the Great Fry, before its shell cracks. Preserve the bright pre-break frames in the teaser. During and after the Great Fry, orbital and continental shots show widespread northern African devastation from the Atlantic coast to Egypt and out across the Mediterranean and neighboring Eurasia. Use uplifted and subsided shelves, local dry basins, and surviving seas. After the crack, use nearby concave shell fragments. Cradle Prime breaks away with the slab it is rooted into. Its bent pyramidal shape is grown from Wood roots around Earth and Metal with Fire channels. Synodic Water only exists at water-rich sites and does not appear here.
+
 ## Hero Image 1: The Moon
-**Prompt:** Earth's moon hanging in a dark, star-filled night sky. Ominous serene atmosphere.
+**Prompt:** The intact Moon as the first fleet sees it. Organic Synodic channels vein the craters and converge into an enormous near-side ring low on the face that always looks toward Earth. Raised portions expose ribs before the circuit dives underground. The ring measures roughly one-third to one-half of the Moon’s radius. Frame the ring from the Earthward side with Earth’s huge blue atmospheric limb behind or beneath it. The ring faces Earth’s core. [Near-side story reference](../../ff-story/media/settings/after-time/moon/lunar-approach-near-side.png).
 
 ## Hero Image 2: Moon over Water
-**Prompt:** Earth's moon reflecting in a calm, dark ocean at night. Eerie silence, dark blue and silver color palette. Cinematic, grainy film stock.
+**Prompt:** The small, close Moon diffused into Earth’s horizon haze and reflecting in a calm dark ocean before the Fry. Eerie silence, dark blue and silver color palette. Cinematic, grainy film stock.
 
 ## Hero Image 3: Moon over Desert
-**Prompt:** The moon hanging over a vast, silent desert with sharp rock formations. Long shadows, desolate atmosphere. 70s sci-fi aesthetic.
+**Prompt:** The low Moon hanging in the same atmosphere over a vast, silent desert, before the Fry. Long shadows, desolate atmosphere. 70s sci-fi aesthetic.
 
 ## Hero Image 4: City with Monoliths
 **Prompt:** A city at night, silhouettes of buildings against a dark sky. 
 Vague, towering silhouettes of stadium-sized **Monoliths** standing motionless in the distance staring down at the city. They feature **two massive legs and two primary arms** stretched to the ground, and enormous heads that arch forward over the buildings. They appear "grown" (biomimetic organic-mechanical) rather than industrially built.
-The Earth's moon is visible behind them. Dark, atmospheric, monumental scale. (These are the Elder Synodics, often mistakenly called "Tripods" by the public.)
+The low Moon is visible through connected blue atmospheric haze behind them. Dark, atmospheric, monumental scale. (These are the Elder Synodics, often mistakenly called "Tripods" by the public.)
 
 ## Redacted Quote
 **Prompt:** Pretend there was a redacted quote from Nostradamus.
