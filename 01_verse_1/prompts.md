@@ -6,8 +6,7 @@
 **Prompt:** The intact round Moon brightens like a second sun from within Earth’s atmospheric fringe. Keep the original bright eruption stills as the pre-break phase. Where Earth is seen at continent scale, the damage is concentrated across northern Africa and reaches into adjacent continents.
 
 ## Hero Image 2: Glazing Ocean
-**Prompt:** A hyper-realistic, high-resolution photograph of a vast ocean under a massive, glowing moon. 
-The water surface is steaming and shimmering crystalline glaze like molten glass. The atmosphere is heavy with a warm, golden heat haze. The moon's reflection is distorted by the changing texture of the water. Cinematic, photorealistic, 8k.
+**Prompt:** A high-resolution coastal photograph of fire lighting the clouds above dark liquid water. Closely spaced curved magnetic sound ripples pull the surface into taut ridges. Copper and gold reflections trace the crests, with dark troughs between them. Frame the surface from above the shore so the sweeping pattern is readable.
 
 ## Hero Image 3: Melting Power Lines
 **Prompt:** A high-resolution, cinematic of high tension power overhead electrical cables against an expansive horizon. 

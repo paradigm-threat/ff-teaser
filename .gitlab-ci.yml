@@ -14,13 +14,23 @@ pages:
     - git archive HEAD | tar -x -C public
     - 'curl --fail --silent --show-error --location --retry 3 --output /tmp/stars-die.mp3 https://gitlab.com/clevertree/forgotten-future-site/-/raw/3f36fd73368413ddd26eb118f792ee11515dd38c/public/audio/song/stars-die.mp3'
     - 'printf "%s  %s\n" a6dbf46726c9c4a70078dcc8023e8365a6a52de778d8f2e6c828f829bd30bcc0 /tmp/stars-die.mp3 | sha256sum --check'
-    - install -d public/releases/stars-die/v1
-    - python3 render_teaser.py --audio /tmp/stars-die.mp3 --output public/releases/stars-die/v1/teaser.mp4 --jobs 2
-    - cp stars-die.en.vtt public/releases/stars-die/v1/captions.en.vtt
-    - python3 scripts/publish_teaser_transcript.py public/releases/stars-die/v1/transcript.html
-    - install -d public/releases/stars-die/v2
-    - python3 render_teaser.py --audio /tmp/stars-die.mp3 --cut teaser-cut-v2.json --release-check --output public/releases/stars-die/v2/teaser.mp4 --jobs 2
-    - cp stars-die.en.vtt public/releases/stars-die/v2/captions.en.vtt
-    - python3 scripts/publish_teaser_transcript.py public/releases/stars-die/v2/transcript.html --cut teaser-cut-v2.json
+    - |
+      for version in 1 2; do
+        release="public/releases/stars-die/v$version"
+        install -d "$release"
+        for file in teaser.mp4 captions.en.vtt transcript.html; do
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 90 \
+            --output "$release/$file" "https://ff-teaser-12140e.gitlab.io/releases/stars-die/v$version/$file"
+        done
+      done
+      printf '%s  %s\n' \
+        dba0950fa5897af0ac8bd5712b375bf68590f5b018e8dcd168819d35cf24956a public/releases/stars-die/v1/teaser.mp4 \
+        ec49b6bd81cc8dff768f85e9019453cfc7f2e613c3c0d1453c7773abbb5cbc33 public/releases/stars-die/v2/teaser.mp4 |
+        sha256sum --check
     - (cd public/releases/stars-die/v2 && sha256sum teaser.mp4 > teaser.mp4.sha256)
-    - 'printf "%s\n" ''<!doctype html><html lang="en"><meta charset="utf-8"><title>Forgotten Future Teaser</title><h1>Forgotten Future Teaser</h1><p><a href="https://www.forgottenfuturebook.com/media/">Watch the teaser</a></p><p><a href="releases/stars-die/v2/teaser.mp4">Revised teaser</a> · <a href="releases/stars-die/v2/transcript.html">Descriptive transcript</a></p><p><a href="releases/stars-die/v1/teaser.mp4">Original teaser</a></p>'' > public/index.html'
+    - install -d public/releases/stars-die/v3
+    - python3 render_teaser.py --audio /tmp/stars-die.mp3 --cut teaser-cut-v3.json --release-check --output public/releases/stars-die/v3/teaser.mp4 --jobs 2
+    - cp stars-die.en.vtt public/releases/stars-die/v3/captions.en.vtt
+    - python3 scripts/publish_teaser_transcript.py public/releases/stars-die/v3/transcript.html --cut teaser-cut-v3.json
+    - (cd public/releases/stars-die/v3 && sha256sum teaser.mp4 > teaser.mp4.sha256)
+    - 'printf "%s\n" ''<!doctype html><html lang="en"><meta charset="utf-8"><title>Forgotten Future Teaser</title><h1>Forgotten Future Teaser</h1><p><a href="https://www.forgottenfuturebook.com/media/">Watch the teaser</a></p><p><a href="releases/stars-die/v3/teaser.mp4">Revised teaser</a> · <a href="releases/stars-die/v3/transcript.html">Descriptive transcript</a></p><p><a href="releases/stars-die/v1/teaser.mp4">Original teaser</a> · <a href="releases/stars-die/v2/teaser.mp4">Previous revision</a></p>'' > public/index.html'

@@ -2,15 +2,17 @@
 
 **Style Guide:** Cinematic, dark sci-fi, realistic epic sci-fi, H.R. Giger meets H.G. Wells, grainy 70s film stock aesthetic, high detail, 8k.
 
-## Hero Image 1: Burning Forest
-**Prompt:** Many large trees cracking and splintering from intense heat, a forest fire raging in the background. 
-The sky is orange and thick with smoke. It's day time, but the sun is obscured by heavy smoke
+## Hero Image 1: Tree Cracked
+**Prompt:** Ground-level view of a violent sky over a dry plain. Branching lightning hits the exposed earth beside a freshly split tree. Keep the ground contact and fresh splinters crisp. The sky and ground strike carry the shot.
 
 ## Hero Image 2: Electric Mountains
 **Prompt:** Jagged mountain peaks being struck by massive, intense electric discharges from a dark, turbulent sky. High contrast, dramatic lighting.
 
-## Hero Image 3: Melting Building
-**Prompt:** A realistic, high-resolution photograph of an old worn brick building. The structure is succumbing to extreme atmospheric heat, with the brickwork and ornate stone details visibly softening and sagging. Intense heat haze and shimmering air distortion. Grounded and epic aesthetic, 8k. Avoid any unnatural looking shapes or effects
+## Bridges Broke
+**Prompt:** A steel truss bridge buckles and breaks above a river. The exposed upper chords are heat-scaled and warped. The shaded crossbeams below stay comparatively intact. A continuous front of fire shines through the split span.
+
+## And Window Sighed
+**Prompt:** Close on bowed iron mullions and glass folding over an old windowsill. The open side of the casement reveals the same white-orange fire front behind blackened rooftops and paler lower façades.
 
 ## Hero Image 4: Mechanical Cells
 **Prompt:** A swarm of small, metallic, globular mechanical cells gathering and self-assembling on the shore of a dark, still lake. 
