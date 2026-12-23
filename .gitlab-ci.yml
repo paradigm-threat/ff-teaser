@@ -1,0 +1,21 @@
+image: debian:bookworm-slim
+
+pages:
+  stage: deploy
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  pages:
+    publish: public
+  before_script:
+    - apt-get update
+    - apt-get install -y --no-install-recommends ca-certificates curl ffmpeg git python3
+  script:
+    - install -d public
+    - git archive HEAD | tar -x -C public
+    - 'curl --fail --silent --show-error --location --retry 3 --output /tmp/stars-die.mp3 https://gitlab.com/clevertree/forgotten-future-site/-/raw/3f36fd73368413ddd26eb118f792ee11515dd38c/public/audio/song/stars-die.mp3'
+    - 'printf "%s  %s\n" a6dbf46726c9c4a70078dcc8023e8365a6a52de778d8f2e6c828f829bd30bcc0 /tmp/stars-die.mp3 | sha256sum --check'
+    - install -d public/releases/stars-die/v1
+    - python3 render_teaser.py --audio /tmp/stars-die.mp3 --output public/releases/stars-die/v1/teaser.mp4 --jobs 2
+    - cp stars-die.en.vtt public/releases/stars-die/v1/captions.en.vtt
+    - python3 scripts/publish_teaser_transcript.py public/releases/stars-die/v1/transcript.html
+    - 'printf "%s\n" ''<!doctype html><html lang="en"><meta charset="utf-8"><title>Forgotten Future Teaser</title><h1>Forgotten Future Teaser</h1><p><a href="https://www.forgottenfuturebook.com/media/">Watch the teaser</a></p><p><a href="releases/stars-die/v1/transcript.html">Descriptive transcript</a></p>'' > public/index.html'

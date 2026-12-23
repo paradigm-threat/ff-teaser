@@ -4,7 +4,11 @@
 ## Lyrics Context
 (Final Fade Out)
 
-## Visual Ideas
+## Release cut
+
+The Great Beast appears at 4:41, then the Metal Vanguard and Rahu. The view returns to Earth under the broken Moon at 4:55. The separate five-element title card carries the end of the song.
+
+## Development notes
 - **04:41 - Final Conflict Sequence:** As the music kicks back in, we witness the **Reclamation of Cradle Zero** (Year 13 AT):
     - **The Pillar of Fire:** A wide shot of the **Desert Base (Cradle Zero)**, dominated by a massive, sky-reaching pillar of heat and energy.
     - **The Vanguard:** **Reset Ajax** and **Reset Rahu** leading a phalanx of **Metal Vessels**. Rahu is framed by the camera as a "Heroic Martyr," his silhouette noble against the flames—reflecting the **Thousand-Year Fallacy** narrative.
