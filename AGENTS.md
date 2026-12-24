@@ -1,5 +1,5 @@
 # Forgotten Future teaser
 
-Use a working branch and open a GitLab merge request to `main`. The default-branch Pages pipeline renders the trailer and publishes the video, captions, and transcript. The [README](README.md) describes the release and local render commands.
+Use a working branch and open a GitLab merge request to `main`. GitLab validates source changes. A manual job packages completed local renders as CI artifacts. The [README](README.md) describes the release and local render commands.
 
-The [shot list](teaser-cut.json) controls the release edit. Consult the [story canon](https://gitlab.com/clevertree/ff-story) when revising artwork or scene descriptions.
+The [v5 shot list](teaser-cut-v5-harbor.json) controls the release edit. Consult the [story canon](https://gitlab.com/clevertree/ff-story) when revising artwork or scene descriptions.

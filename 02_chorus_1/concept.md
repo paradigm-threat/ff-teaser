@@ -8,7 +8,7 @@
 ## Visual Ideas
 - **01:05 - Stars Die:** Cut to a wide shot of the Moon in close proximity to the Earth. The heat blast continues to strike the planet. The Moon is now fully erupted, appearing as a disintegrating ball of rock and plasma. The scene cuts between different dramatic angles of this celestial destruction.
 - **01:20 - Blinding Skies:** Cut back to a "from-Earth" perspective. The Moon has become a blinding fireball dominating the sky.
-- **The Walkers:** During this 20-second sequence, we see the **Synodic Walkers** (introduced in the intro). They are now active inside the city, systematically "harvesting" infrastructure. They wield invisible thermal beams, dismantling or "glazing" buildings into raw materials. Crucially, they seem completely uninterested in the Moon's cataclysm, focused entirely on their own work agendas as if the destruction of the world is merely a logistical hurdle.
+- **01:28 - Street-level aftermath:** An empty street leads to the harbor. Burned roof beams and blackened upper walls contrast with pale stone below, showing the heat came from above.
 - **Sequence: Fragments of Truth:**
     - Lem's disorienting Aether-Drive fugue.
     - Novak's silent reveal of Lem's artificial architecture.

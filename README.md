@@ -23,9 +23,13 @@ Each shot in [teaser-cut-v4.json](teaser-cut-v4.json) records an absolute start 
 
 Edit the shot list and rerender to change the trailer. The numbered directories retain the concept artwork and development notes, including alternates. Use the [story canon](https://gitlab.com/clevertree/ff-story) when revising scenes. Review the cut and captions around any changed timing.
 
-## Publish
+## Validate and package v5
 
-Open a GitLab merge request to `main`. After merging, GitLab Pages renders from the committed stills and the pinned, checksum-verified soundtrack. The revised video, captions, and descriptive transcript share the `/releases/stars-die/v4/` path. For future cuts, update the path in the project pipeline and the website together so the browser can cache each release independently. Verify playback and seeking after the Pages job succeeds, then merge the website change.
+GitLab validates the v5 timeline and captions on ordinary pushes and merge requests. The source-only checkout expects the locally saved harbor image at release-v2/harbor-street-after-fry.png when rendering. Keep the approved soundtrack and generated files in the local media library.
+
+Build widescreen and portrait from teaser-cut-v5-harbor.json and use stars-die-v5.en.vtt for the captions. Export the timeline as teaser-cut-v5-harbor.json and the captions as captions.en.vtt next to teaser-v5-harbor.mp4 and transcript.html. The portrait renderer produces the two mobile MP4s and cover in mobile/.
+
+Run the package_local_teaser job on a trusted shell runner tagged ff-local-render. Set FF_TEASER_RENDER_DIR to the absolute path to the render folder on that runner. The runner needs Python 3 and FFprobe. The job validates the files and uploads them as a GitLab job artifact. It makes no media downloads or Pages deployment.
 
 ## Prepare the revised cut
 
