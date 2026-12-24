@@ -1,88 +1,24 @@
-image: debian:bookworm-slim
+stages: [validate, package]
 
-stages:
-  - build
-  - deploy
-
-render_widescreen:
-  stage: build
-  rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
-  before_script:
-    - apt-get update
-    - apt-get install -y --no-install-recommends ca-certificates curl ffmpeg python3
+validate_teaser:
+  stage: validate
+  image: python:3.11-slim
   script:
-    - 'curl --fail --silent --show-error --location --retry 3 --output /tmp/stars-die.mp3 https://gitlab.com/clevertree/forgotten-future-site/-/raw/3f36fd73368413ddd26eb118f792ee11515dd38c/public/audio/song/stars-die.mp3'
-    - 'printf "%s  %s\n" a6dbf46726c9c4a70078dcc8023e8365a6a52de778d8f2e6c828f829bd30bcc0 /tmp/stars-die.mp3 | sha256sum --check'
-    - python3 render_teaser.py --audio /tmp/stars-die.mp3 --cut teaser-cut-v4.json --output build/widescreen/teaser.mp4 --jobs 2
+    - python3 scripts/validate_teaser_release.py
+
+package_local_teaser:
+  stage: package
+  tags: [ff-local-render]
+  needs: [validate_teaser]
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $FF_TEASER_RENDER_DIR'
+      when: manual
+      allow_failure: true
+  script:
+    - python3 scripts/validate_teaser_release.py --render-dir "$FF_TEASER_RENDER_DIR"
+    - mkdir -p build/teaser/mobile
+    - cp "$FF_TEASER_RENDER_DIR"/{teaser-v5-harbor.mp4,captions.en.vtt,transcript.html,teaser-cut-v5-harbor.json} build/teaser/
+    - cp "$FF_TEASER_RENDER_DIR"/mobile/{teaser-portrait.mp4,vertical-short.mp4,cover.jpg} build/teaser/mobile/
   artifacts:
-    paths:
-      - build/widescreen/teaser.mp4
-
-render_portrait:
-  stage: build
-  rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
-  before_script:
-    - apt-get update
-    - apt-get install -y --no-install-recommends ca-certificates curl ffmpeg python3 python3-pil fonts-dejavu-core
-  script:
-    - 'curl --fail --silent --show-error --location --retry 3 --output /tmp/teaser-v3.mp4 https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/teaser.mp4'
-    - 'printf "%s  %s\n" c0b8990c86e2b452f87ca7d79f1fb12751096d62f1d25983b895f2639d33c1a1 /tmp/teaser-v3.mp4 | sha256sum --check'
-    - python3 scripts/render_portrait.py /tmp/teaser-v3.mp4 stars-die.en.vtt build/mobile --cut teaser-cut-v4.json
-  artifacts:
-    paths:
-      - build/mobile/
-
-pages:
-  stage: deploy
-  needs: [render_widescreen, render_portrait]
-  rules:
-    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
-  pages:
-    publish: public
-  before_script:
-    - apt-get update
-    - apt-get install -y --no-install-recommends ca-certificates curl git python3
-  script:
-    - install -d public
-    - git archive HEAD | tar -x -C public
-    - |
-      for version in 1 2 3; do
-        release="public/releases/stars-die/v$version"
-        install -d "$release"
-        for file in teaser.mp4 captions.en.vtt transcript.html; do
-          curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 90 \
-            --output "$release/$file" "https://ff-teaser-12140e.gitlab.io/releases/stars-die/v$version/$file"
-        done
-      done
-      printf '%s  %s\n' \
-        dba0950fa5897af0ac8bd5712b375bf68590f5b018e8dcd168819d35cf24956a public/releases/stars-die/v1/teaser.mp4 \
-        ec49b6bd81cc8dff768f85e9019453cfc7f2e613c3c0d1453c7773abbb5cbc33 public/releases/stars-die/v2/teaser.mp4 \
-        c0b8990c86e2b452f87ca7d79f1fb12751096d62f1d25983b895f2639d33c1a1 public/releases/stars-die/v3/teaser.mp4 |
-        sha256sum --check
-    - (cd public/releases/stars-die/v2 && sha256sum teaser.mp4 > teaser.mp4.sha256)
-    - (cd public/releases/stars-die/v3 && sha256sum teaser.mp4 > teaser.mp4.sha256)
-    - |
-      for file in teaser-portrait.mp4 instagram-reel.mp4 cover.jpg SHA256SUMS; do
-        release="public/releases/stars-die/v3/mobile"
-        install -d "$release"
-        curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 90 \
-          --output "$release/$file" "https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile/$file"
-      done
-      (cd public/releases/stars-die/v3/mobile && sha256sum --check SHA256SUMS)
-    - |
-      release="public/releases/stars-die/v3/mobile-v2"
-      install -d "$release"
-      for file in teaser-portrait.mp4 vertical-short.mp4 cover.jpg SHA256SUMS; do
-        curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 90 \
-          --output "$release/$file" "https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/mobile-v2/$file"
-      done
-      (cd "$release" && sha256sum --check SHA256SUMS)
-    - install -d public/releases/stars-die/v4
-    - cp build/widescreen/teaser.mp4 public/releases/stars-die/v4/
-    - cp -R build/mobile public/releases/stars-die/v4/mobile
-    - cp stars-die.en.vtt public/releases/stars-die/v4/captions.en.vtt
-    - python3 scripts/publish_teaser_transcript.py public/releases/stars-die/v4/transcript.html --cut teaser-cut-v4.json
-    - (cd public/releases/stars-die/v4 && sha256sum teaser.mp4 mobile/teaser-portrait.mp4 mobile/vertical-short.mp4 mobile/cover.jpg > SHA256SUMS)
-    - 'printf "%s\n" ''<!doctype html><html lang="en"><meta charset="utf-8"><title>Forgotten Future Teaser</title><h1>Forgotten Future Teaser</h1><p><a href="https://www.forgottenfuturebook.com/media/">Watch the teaser</a></p><p><a href="releases/stars-die/v4/teaser.mp4">Widescreen teaser</a> · <a href="releases/stars-die/v4/mobile/teaser-portrait.mp4">Full-screen portrait teaser</a> · <a href="releases/stars-die/v4/mobile/vertical-short.mp4">YouTube Short and Instagram Reel</a> · <a href="releases/stars-die/v4/transcript.html">Descriptive transcript</a></p><p><a href="releases/stars-die/v1/teaser.mp4">Original teaser</a> · <a href="releases/stars-die/v2/teaser.mp4">Second cut</a> · <a href="releases/stars-die/v3/teaser.mp4">Previous cut</a></p>'' > public/index.html'
+    name: forgotten-future-teaser-v5
+    paths: [build/teaser/]
