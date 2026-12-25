@@ -64,10 +64,10 @@
   },
   {
     "at": 51.14,
-    "image": "01_verse_1/04_blinding_heat_blast/hero_4_blinding_heat_blast.webp",
-    "framing": "fill",
+    "image": "release-v2/great-fry-heat-front.png",
+    "framing": "native",
     "motion": "static",
-    "scene": "A brilliant lunar rim lights the clouds from above as sparks fall toward Earth."
+    "scene": "A white heat front crosses a coastal city and scorches rooftops from above. The intact Moon hangs low at the edge of the glare."
   },
   {
     "at": 55.9,
@@ -92,10 +92,10 @@
   },
   {
     "at": 83.2,
-    "image": "01_verse_1/03_melting_power_lines/hero_3_melting_power_lines.webp",
+    "image": "release-v2/great-fry-sagging-wires.png",
     "motion": "static",
-    "scene": "Molten power lines sag in the fire as heat sweeps through a deserted street.",
-    "framing": "fill"
+    "scene": "Heat from the sky scorches the tops of utility poles and pulls the wires into long drooping arcs.",
+    "framing": "native"
   },
   {
     "at": 87.98,
@@ -221,11 +221,11 @@
   },
   {
     "at": 204.0,
-    "image": "06_verse_3/01_mission_one_extinguish/hero_1_future_war_&_pillar_of_fire_1.png",
+    "image": "release-v2/ember-basin-fire-city.png",
     "motion": "static",
-    "scene": "Soldiers take cover near the Pillar of Fire while giant walkers loom through the smoke.",
+    "scene": "Gorgon builders maintain a heat refuge beneath the Fire City’s pillar of fire.",
     "chapter": "The After Time",
-    "framing": "fill"
+    "framing": "native"
   },
   {
     "at": 209.02,
@@ -236,9 +236,9 @@
   },
   {
     "at": 214.9,
-    "image": "release-v2/cradle-zero.png",
+    "image": "release-v2/lem-earth-ruin.png",
     "motion": "static",
-    "scene": "The Cable Trail leads through red sand to the ground-level Gorgon hive.",
+    "scene": "Lem wakes in living roots inside a damaged and abandoned Earth laboratory.",
     "framing": "native"
   },
   {
@@ -298,11 +298,11 @@
   },
   {
     "at": 281.04,
-    "image": "08_outro/01_siege_of_the_fire_city/hero_1_the_great_beast_2.png",
-    "motion": "in",
-    "scene": "The Great Beast emerges through smoke, its red eyes visible above the ruined ground.",
-    "chapter": "Cradle Zero",
-    "framing": "fill"
+    "image": "release-v2/great-beast-ember-basin.png",
+    "motion": "static",
+    "scene": "The Great Beast rests on two legs and two long arms as it draws heat from a fissure near the Fire City.",
+    "chapter": "The Ember Basin",
+    "framing": "native"
   },
   {
     "at": 285.78,
@@ -313,10 +313,10 @@
   },
   {
     "at": 291.88,
-    "image": "08_outro/03_rahu_extinguishing_fire/hero_3_electromagnetic_vortex_2.png",
+    "image": "release-v2/rahu-fire-city-encounter.png",
     "motion": "static",
-    "scene": "Rahu stands inside a curving band of light as Cradle Zero burns.",
-    "framing": "fill"
+    "scene": "One Gorgon holds its ground before Rahu as the others withdraw into the Fire City arches.",
+    "framing": "native"
   },
   {
     "at": 295.0,

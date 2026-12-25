@@ -1,25 +1,25 @@
 # Stars Die · Forgotten Future teaser
 
-The revised 5:01 cut pairs Porcupine Tree’s **Stars Die** with an opening concept and AI-visual disclosure followed by 44 illustrated and animated shots. The Great Fry and the breaking Moon give way to the broadcast, salvage, reconstruction, and Cradle Zero. The Great Fry restores the original glowing-Moon art, and the Pillar of Fire battle starts at 3:24. The failing CRT, advancing smog, and coastal lightning use original animation.
+The 5:01 concept teaser opens with a visual disclosure. The Great Fry and the breaking Moon give way to the broadcast, salvage, and reconstruction. The v5 shot list shows the Ember Basin Fire City at 3:24, Lem waking in the overgrown Earth lab at 3:35, and Rahu facing the lone Gorgon at 4:52. The failing CRT, advancing smog, and coastal lightning use original animation.
 
 - [Watch on Forgotten Future](https://www.forgottenfuturebook.com/media/)
-- [Revised MP4](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v4/teaser.mp4) · [Descriptive transcript](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v4/transcript.html) · [Previous revision](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/teaser.mp4) · [Original cut](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v1/teaser.mp4)
-- [Revised shot list](teaser-cut-v4.json)
-- [English captions](stars-die.en.vtt)
+- [Archived v4 MP4](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v4/teaser.mp4) · [v4 transcript](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v4/transcript.html) · [Previous revision](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v3/teaser.mp4) · [Original cut](https://ff-teaser-12140e.gitlab.io/releases/stars-die/v1/teaser.mp4)
+- [Current shot list](teaser-cut-v5-harbor.json)
+- [English captions](stars-die-v5.en.vtt)
 
 ## Render a local copy
 
 Use Python 3.9 or later and FFmpeg with `ffprobe`, H.264 (`libx264`), and AAC.
 
 ```sh
-python3 render_teaser.py --audio /path/to/stars-die.mp3 --cut teaser-cut-v4.json --output stars-die-teaser.mp4
+python3 render_teaser.py --audio /path/to/stars-die.mp3 --cut teaser-cut-v5-harbor.json --output stars-die-teaser.mp4
 ```
 
 The cut expects the 301.256-second master used on the site. Local audio and video are ignored by Git. The renderer produces a 1920×1080, 30 fps MP4 with web streaming metadata and chapters, and checks frame count and soundtrack length before replacing the output. `--height 360` makes a smaller review copy.
 
 ## Edit the cut
 
-Each shot in [teaser-cut-v4.json](teaser-cut-v4.json) records an absolute start time, source path, framing, and description. The last shot ends with the recording. Major section cuts follow the musical transitions. Many interior cuts follow peaks in the 55–155 Hz band around the editorial cue. The broadcast alternates between the failing TV, radio listeners, and a lunar salvage crew.
+Each shot in [teaser-cut-v5-harbor.json](teaser-cut-v5-harbor.json) records an absolute start time, source path, framing, and description. The last shot ends with the recording. Major section cuts follow the musical transitions. Many interior cuts follow peaks in the 55–155 Hz band around the editorial cue. The broadcast alternates between the failing TV, radio listeners, and a lunar salvage crew.
 
 Edit the shot list and rerender to change the trailer. The numbered directories retain the concept artwork and development notes, including alternates. Use the [story canon](https://gitlab.com/clevertree/ff-story) when revising scenes. Review the cut and captions around any changed timing.
 
@@ -42,7 +42,7 @@ python3 render_teaser.py --audio /path/to/stars-die.mp3 --cut teaser-cut-v4.json
 python3 scripts/publish_teaser_transcript.py /path/to/transcript.html --cut teaser-cut-v4.json
 ```
 
-Review the entire local render with captions, including the handoff into the broadcast and the final Cradle Zero sequence. Verify the v4 video, transcript, and checksum on GitLab Pages before updating the website’s archive URL, playback path, and checksum.
+Review the entire local render with captions, including the Earth lab and the Ember Basin closing sequence. Verify the video, transcript, and checksum before updating the website’s archive URL, playback path, and checksum.
 
 
 ## Mobile and social files
